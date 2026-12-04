@@ -153,3 +153,8 @@ function mk_set_prompt
 {
 	PS1="$(mk_make_prompt)"
 }
+
+function mk_set_path
+{
+	export PATH=/usr/local/bin:${PATH}
+}
